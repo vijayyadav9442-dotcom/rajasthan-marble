@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RAJASTHAN MARBLE AND GRANITE</title>
+  <style>
+    :root{
+      --brand:#0b5345;
+      --accent:#00796b;
+      --muted:#666;
+      --bg:#fafafa;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background:var(--bg);
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+    }
+    /* Header */
+    .site-header{
+      background: linear-gradient(90deg,var(--brand),#065a4f);
+      color:#fff;
+      padding:28px 18px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+    .logo {
+      width:64px;
+      height:64px;
+      border-radius:8px;
+      background:rgba(255,255,255,0.12);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      letter-spacing:0.6px;
+      font-size:18px;
+    }
+    .brand h1{
+      margin:0;
+      font-size:20px;
+      line-height:1;
+      letter-spacing:0.6px;
+    }
+    .brand p{
+      margin:0;
+      font-size:12px;
+      opacity:0.9;
+    }
+    nav a{
+      color:rgba(255,255,255,0.95);
+      text-decoration:none;
+      margin-left:18px;
+      font-weight:600;
+      font-size:14px;
+    }
+    /* Hero */
+    .hero{
+      padding:48px 18px;
+      display:grid;
+      grid-template-columns:1fr;
+      gap:24px;
+      align-items:center;
+      max-width:1100px;
+      margin:0 auto;
+    }
+    .hero-card{
+      background:var(--card);
+      border-radius:12px;
+      padding:28px;
+      box-shadow:0 6px 18px rgba(20,20,20,0.05);
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      text-align:left;
+    }
+    .hero-card h2{
+      margin:0;
+      color:var(--brand);
+      font-size:28px;
+    }
+    .hero-card p{ margin:0; color:var(--muted) }
+    .actions{
+      margin-top:12px;
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .btn{
+      padding:10px 16px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:700;
+      display:inline-block;
+    }
+    .btn-primary{
+      background:var(--accent);
+      color:white;
+    }
+    .btn-outline{
+      background:transparent;
+      border:2px solid var(--accent);
+      color:var(--accent);
+    }
+    /* Products preview */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:18px;
+      margin-top:20px;
+    }
+    .card{
+      background:var(--card);
+      padding:16px;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(10,10,10,0.04);
+      text-align:center;
+    }
+    .card .img img{
+      height:140px;
+      width:100%;
+      object-fit:cover;
+      border-radius:8px;
+    }
+    .card h3{ margin:6px 0 4px 0; font-size:16px }
+    .card p{ margin:0; font-size:13px; color:var(--muted) }
+    /* Footer */
+    footer{
+      margin-top:32px;
+      padding:20px;
+      text-align:center;
+      color:var(--muted);
+      font-size:14px;
+    }
+    /* Responsive */
+    @media(min-width:880px){
+      .hero{ grid-template-columns: 1fr 420px; align-items:stretch; }
+      .hero-card{ height:100% }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">RMG</div>
+      <div>
+        <h1>RAJASTHAN MARBLE AND GRANITE</h1>
+        <p>Quality Marble • Tiles • Sanitaryware • Hardware</p>
+      </div>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-card">
+        <h2 id="hero-title">Premium marble & Granites from south and Rajasthan</h2>
+        <p>We supply high-quality marble slabs, floor & wall tiles, sanitaryware and hardware fittings to builders, contractors and homeowners. Reliable delivery and expert advice.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#products">Explore Products</a>
+          <a class="btn btn-outline" href="#contact">Get a Quote</a>
+        </div>
+
+        <div id="products" class="grid">
+          <div class="card">
+            <div class="img">
+              <img src="images/natural-marble.jpg" alt="Natural Marble">
+            </div>
+            <h3>Natural Marble</h3>
+            <p>Slabs & tiles — cut-to-size available</p>
+          </div>
+          <div class="card">
+            <div class="img">
+              <img src="images/tiles.jpg" alt="Vitfied, Ceramic & Porcelain Tiles">
+            </div>
+            <h3>Ceramic & Porcelain</h3>
+            <p>Floor & wall tiles in many finishes</p>
+          </div>
+          <div class="card">
+            <div class="img">
+              <img src="images/sanitary.jpg" alt="Sanitaryware">
+            </div>
+            <h3>Sanitaryware</h3>
+            <p>Toilets, basins, faucets & fittings</p>
+          </div>
+          <div class="card">
+            <div class="img">
+              <img src="images/hardware.jpg" alt="Hardware">
+            </div>
+            <h3>Hardware</h3>
+            <p>Door fittings, handles & accessories</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Contact & hours">
+        <h3>Contact Us</h3>
+        <p style="margin:0 0 8px 0">Phone: +91 7004665667<br/>Email: vijayyadav9442@gmail.com</p>
+        <p style="font-size:13px; color:var(--muted); margin-top:8px">Showroom: SHARSHA MADHEPURA ROAD, NEAR COMMARCE COLLAGE, WD NO 21, MADHEPURA, BIHAR </p>
+        <div style="margin-top:12px">
+          <a class="btn btn-primary" href="#contact">Visit Showroom</a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" style="max-width:1100px;margin:28px auto;padding:0 18px;">
+      <div style="background:var(--card);padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.04)">
+        <h3 style="margin-top:0;color:var(--brand)">About Rajasthan Marble and Granite</h3>
+        <p style="color:var(--muted);margin-bottom:0">We specialize in premium natural stone and building hardware sourced from Rajasthan, south, and all over india. Whether you are a contractor or a homeowner, we provide tailored solutions with timely delivery and quality assurance.</p>
+      </div>
+    </section>
+
+    <section id="contact" style="max-width:1100px;margin:28px auto;padding:0 18px;">
+      <div style="background:var(--card);padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.04)">
+        <h3 style="margin-top:0;color:var(--brand)">Get in Touch</h3>
+        <p style="color:var(--muted);margin:0 0 12px 0">
+          📍 NEAR COMMARCE COLLAGE MADHEPURA BIHAR<br/>
+          📞 +91 7004665667<br/>
+          ✉️ <a href="mailto:vijayyadav9442@gmail.com">vijayyadav9442@gmail.com</a>
+        </p>
+        <a class="btn btn-primary" href="https://wa.me/917004665667" target="_blank">Chat on WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Rajasthan Marble and Granite. All rights reserved.</p>
+  </footer>
+</body>
+</html>
